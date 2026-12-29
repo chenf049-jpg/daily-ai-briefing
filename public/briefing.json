@@ -1,8 +1,18 @@
 {
-  "date": "2026-12-28",
-  "update_time": "2026-12-28 04:29:48",
+  "date": "2026-12-29",
+  "update_time": "2026-12-29 05:43:28",
   "total": 5,
   "items": [
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "categories": [
+        "general_ai"
+      ],
+      "source": "Ars Technica",
+      "reason": "AI 领域重要动态，来自一线科技媒体的深度报道。"
+    },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
@@ -17,16 +27,6 @@
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "categories": [
-        "general_ai"
-      ],
-      "source": "Ars Technica",
-      "reason": "AI 领域重要动态，来自一线科技媒体的深度报道。"
-    },
-    {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "categories": [
         "general_ai"
       ],
