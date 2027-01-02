@@ -1,8 +1,18 @@
 {
-  "date": "2027-01-01",
-  "update_time": "2027-01-01 05:06:11",
+  "date": "2027-01-02",
+  "update_time": "2027-01-02 04:38:56",
   "total": 5,
   "items": [
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "categories": [
+        "general_ai"
+      ],
+      "source": "Ars Technica",
+      "reason": "AI 领域重要动态，来自一线科技媒体的深度报道。"
+    },
     {
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
@@ -17,16 +27,6 @@
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "summary": "Without good prompts, AI writes too many words too quickly.",
-      "categories": [
-        "general_ai"
-      ],
-      "source": "Ars Technica",
-      "reason": "AI 领域重要动态，来自一线科技媒体的深度报道。"
-    },
-    {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "categories": [
         "general_ai"
       ],
